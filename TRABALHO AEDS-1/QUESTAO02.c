@@ -105,7 +105,7 @@ void acima_media(TipoLista *Lista)
     }
     printf("A quantidade de valores acima da media e:%d", V);
 }
-abaixo_sete(TipoLista *Lista)
+void abaixo_sete(TipoLista *Lista)
 {
     int V = 0;
     for (int i = Lista->primeiro; i != Lista->ultimo; i++)
