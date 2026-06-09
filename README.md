@@ -50,19 +50,6 @@ Estrutura de dados sequencial com acesso a qualquer elemento:
 - **Paradigma:** Procedural
 - **Conceitos:** Ponteiros, alocação dinâmica de memória, estruturas
 
-## 📖 Como usar
-
-Cada diretório contém:
-- Arquivos `.c` - Implementação das estruturas
-- Arquivos `.h` - Definições (headers)
-- `main.c` ou programa de teste - Exemplos de uso
-
-Para compilar:
-```bash
-gcc -o programa arquivo.c -Wall
-./programa
-```
-
 ## 🎯 Objetivos de Aprendizado
 
 - Entender o funcionamento de estruturas de dados fundamentais
